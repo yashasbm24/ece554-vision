@@ -1,0 +1,4 @@
+Included locally: two original PNGs extracted from slide 13 of nav_wearable.pptx.
+Referenced remotely: 42 GitHub figures in README section 15; internet required.
+Missing: original bytes for all 35 historical image entries listed in screenshot_inventory.csv.
+Extract the ZIP before opening README.md to display the local PNGs.

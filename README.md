@@ -81,3 +81,16 @@ For LiteRT export, `src/pack_export.py --model PATH --output KIT.zip` packages
 the chosen checkpoint, the calibration images and labels, the replay, audio,
 and the export and benchmark scripts. The included README gives the FP32 and
 INT8 commands for x86-64 Linux and the benchmarking commands for the Pi.
+
+## Signal-state experiments and project documentation
+
+`src/signal_state.py` adds experimental pedestrian-signal appearance estimates
+(walk / hand templates and countdown tracking) used by `wearable.py` and
+`live_detect.py`. `src/prepare_belgiumts.py` converts the BelgiumTS raw
+annotations into YOLO labels. `live_detect.py --show-distance` expects a
+`sensor.py` module with `UltrasonicSensor` on the Pi; it is not part of this
+repository.
+
+The consolidated project write-up (team, setup, experiments, results and
+screenshot inventory) is in [`docs/PROJECT_README.md`](docs/PROJECT_README.md).
+The IEEE-format paper and slide deck are in `docs/`.
